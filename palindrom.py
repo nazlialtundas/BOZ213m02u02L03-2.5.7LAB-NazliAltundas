@@ -1,3 +1,4 @@
+#m02u02l03
 text = input("Metin girin: ")
 
 text = text.lower()
